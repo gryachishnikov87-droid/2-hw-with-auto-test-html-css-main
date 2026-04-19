@@ -3,12 +3,16 @@
    margin: 0;
    box-sizing: border-box;
     /* Свойства для сброса начальных стилей элементов */
-}
+} 
+[data-cy="hw2-select-pre"] {
+    
+    background-repeat: no-repeat;}
 
 body {
     font-style: normal;
     line-height: normal;
     font-family: Inter , sans-serif;
+    background: #fff;
 }
 
 header { 
@@ -29,6 +33,7 @@ header span {
     background: #fafaff;
     width: 1440px;
     height: 1024px;
+    padding: 60px 0;
     /* Стили для первой секции */
 }
 
@@ -36,6 +41,7 @@ header span {
     font-weight: 700;
     font-size: 48px;
     color: #303030;
+    margin-bottom: 20px;
     /* Стили для заголовка в первой секции */
 }
 
@@ -47,6 +53,7 @@ header span {
 }
 
 .main-image {
+    max-width: 715px;
     <svg width="715" height="508" viewBox="0 0 715 508" fill="none" xmlns="http://www.w3.org/2000/svg">
   <mask id="mask0_1_12" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="715" height="508">
     <path d="M715 0H0V508H715V0Z" fill="white" />
@@ -226,6 +233,7 @@ color: #303030;
     font-weight: 700;
     font-size: 24px;
     color: #303030;
+    margin-bottom: 25px;
     /* Стили для заголовков во второй секции */
 }
 
@@ -233,6 +241,7 @@ color: #303030;
     width: 424px;
     height: 111px;
     background: #fff;
+    padding: 0 20px;
     /* Стили для маркированного списка во второй секции */
 }
 
@@ -240,6 +249,9 @@ color: #303030;
     width: 670px;
     height: 57px;
     background: #fff;
+    padding: 0 20px;
+    font-weight: 400;
+    font-size: 16px;
     /* Стили для нумерованного списка во второй секции */
 }
 
@@ -249,6 +261,8 @@ color: #303030;
     background: #fff
     /* Стили для подписей чекбоксов */
 }
+[data-cy="hw2-about-table-pre"] {
+    font-size: 14px;}
 
 .text-field {
     border: 1px solid rgba(48, 48, 48, 0.3);
@@ -256,6 +270,7 @@ color: #303030;
     width: 330px;
     height: 36px;
     background: rgba(255, 255, 255, 0);
+    font-size: 16px;
     /* Стили для односточного поля ввода текста */
 }
 
@@ -273,7 +288,8 @@ color: #303030;
 .line {
     border: 1px solid rgba(48, 48, 48, 0.3);
     width: 1440px;
-    height: 0px; 
+    height: 0px;
+    margin: 60px 0; 
     /* Стили для линии */
 }
 
@@ -290,6 +306,7 @@ th, td {
     font-size: 14px;
     text-align: center;
     color: #303030;
+    padding: 12px 15px !important;
     /* Стили для ячеек таблицы */
 }
 
@@ -297,7 +314,13 @@ footer {
     width: 1440px;
     height: 70px;
     background: rgba(163, 167, 255, 0.3);
+    padding: 26px 0;
     /* Стили для футера */
+}
+[data-cy="hw-footer-link-pre"] {
+    font-weight: 400;
+    font-size: 14px;
+    text-decoration: none;
 }
 
 .footer-link {
